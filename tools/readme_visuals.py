@@ -10,8 +10,8 @@ from urllib.parse import quote
 CFG = {
     "title": "技术学习记录",
     "sub":   "课程线 + 技术自学线",
-    "stat1": "07", "lab1": "门 课 程", "badge1": "课程",
-    "stat2": "27", "lab2": "篇 笔 记",
+    "stat1": "08", "lab1": "门 课 程", "badge1": "课程",
+    "stat2": "28", "lab2": "篇 笔 记",
 }
 BLUE, ORANGE, GREY = "#1B44C8", "#E4593A", "#c3cad6"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
